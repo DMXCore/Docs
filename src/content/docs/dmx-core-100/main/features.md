@@ -108,7 +108,7 @@ title: Features
 * Passthrough feature on DMX ports
 * Fade in/out and cross-fade cues, including masking for DMX channels that shouldn't fade
 * Bounce playback (play cues forward and backwards for simple seamless looping)
-* Import cues from DMXking products, [Pharos Controls DMX Recorder](https://www.pharoscontrols.com/support/designer/software-downloads/#dmx-record), and [Lightjams Art-Net recorder videos](/dmx-core-100/integrations/lightjams)
+* Import cues from DMXking products, [Pharos Controls DMX Recorder](https://www.pharoscontrols.com/support/designer/software-downloads/#dmx-record), [xLights / Falcon Player sequences (FSEQ)](/dmx-core-100/integrations/xlights-fseq), and [Lightjams Art-Net recorder videos](/dmx-core-100/integrations/lightjams)
 
 ### External Control
 

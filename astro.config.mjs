@@ -175,6 +175,7 @@ export default defineConfig({
                 { label: 'Control Values', slug: 'dmx-core-100/integrations/control-values' },
                 { label: 'Q-SYS & Symetrix', slug: 'dmx-core-100/external-control' },
                 { label: 'Lightjams Recorder Import', slug: 'dmx-core-100/integrations/lightjams' },
+                { label: 'xLights Sequence Import (FSEQ)', slug: 'dmx-core-100/integrations/xlights-fseq' },
                 { label: 'Plugins', slug: 'dmx-core-100/integrations/plugins' },
                 { label: 'Symetrix DSP Plugin', slug: 'dmx-core-100/integrations/symetrix' },
                 { label: 'QSys DSP Plugin', slug: 'dmx-core-100/integrations/qsys' },

@@ -77,8 +77,9 @@ Every incoming packet is timestamped when it arrives, so the recording preserves
 Shows recorded elsewhere can be imported as cues instead of re-recorded:
 upload the file in **Utilities > File Explorer** and pick the import action
 offered for it. Supported out of the box are PCAP captures (`.pcap`,
-`.pcapng`, `.cap` - e.g. from Wireshark) and Pharos recordings (`.pdrec`);
-with the Lightjams plugin installed,
+`.pcapng`, `.cap` - e.g. from Wireshark), Pharos recordings (`.pdrec`) and
+[xLights / Falcon Player sequences](/dmx-core-100/integrations/xlights-fseq)
+(`.fseq`); with the Lightjams plugin installed,
 [Lightjams recorder videos](/dmx-core-100/integrations/lightjams)
 (`.mp4`/`.avi`) import the same way.
 
