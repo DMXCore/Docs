@@ -41,6 +41,8 @@ under it, what the import will give: how many channels land on which
 universes. That line updates as you change the settings, and nothing is
 imported until you press **Import**.
 
+![Import Sequence as Cue dialog with the cue name, start universe, channels per universe, and universes that stay dark](/assets/web/xlights-fseq-import.png)
+
 The cue appears in the [Cues](/dmx-core-100/playback/cues) list, named after
 the file. The sequence is removed from the Transfer folder after a successful
 import, like the other import actions. `xlights_networks.xml` stays, so the
