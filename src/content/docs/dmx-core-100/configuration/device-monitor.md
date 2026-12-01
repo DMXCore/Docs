@@ -62,6 +62,15 @@ Good to know:
 - The unit being watched needs nothing: no setting, no sign-in, and no particular license. Only the unit doing the watching needs the Device Monitor.
 - A Satellite Unit does not run the Device Monitor itself, but it can be watched.
 
+### On the portal
+
+When the watching unit is registered to the [DMX Core portal](/dmx-core-100/remote-management), a monitored unit is reported there like any other monitored device. When the monitored unit is registered in the same account as well:
+
+- On the watching unit's **Monitoring** tab, the row's name is a link to the monitored unit's own page.
+- The monitored unit's page has **On its network**: what each unit that monitors it reports, for example "Booth sees it as running". When a unit shows as offline on the portal, this tells a unit that has stopped from one that has only lost its internet connection.
+
+A unit that was added by address is reported, but not linked.
+
 ### Limits
 
 For a monitored unit, the **Status** page has a **Limits** table below Unit Status. Tick a row to get an alarm when that value stays past its limit:
