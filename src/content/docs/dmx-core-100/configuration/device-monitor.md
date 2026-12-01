@@ -23,6 +23,7 @@ Click **Scan** to search the network. Discovered devices are listed with their i
 - **DMXking** interfaces (eDMX, LeDMX, …) - model, serial, supported universes, and firmware
 - **Stream Deck** devices connected over USB
 - **RDM devices** reachable over Art-Net
+- **Other DMX Core units** on the network - name, model, software version, and IP; see [Other DMX Core Units](#other-dmx-core-units)
 
 Click **Monitor** on a discovered device to add it to the monitored list. Devices that can't be discovered automatically can be added with **Add Manual Monitor**.
 
@@ -37,3 +38,26 @@ Monitored devices are checked periodically. The list shows each device's **statu
 If the device is registered to the [DMX Core portal](/dmx-core-100/remote-management), its monitored peripherals are reported there too - including email alerts when a device or peripheral enters a problem state.
 
 For real-time inspection of the DMX data itself, see the [Output Monitor](/dmx-core-100/configuration/output-monitor).
+
+## Other DMX Core Units
+
+One DMX Core can watch the others on the same network, hardware units and desktop software alike. They appear under **DMX Core** in the scan list, with a button that opens that unit's own Web UI.
+
+Click **Monitor** on a unit to watch it. The check asks the unit's application for its status, so **Connected** means the DMX Core software on it is running, not only that the hardware answers on the network. A unit that stops answering goes to **Disconnected** after three missed checks, raises a configuration issue here, and is reported to the portal like any other monitored device.
+
+The unit's **Status** page shows what it reports about itself:
+
+- name, model, software version, and unit ID
+- its Linked Units role (Main Unit, or Satellite Unit of which Main Unit)
+- the show name, what is playing, the recorder state, and whether its output is off
+- how long it has been running, temperatures, CPU, memory, and storage
+
+Turn on **Monitor firmware version** to be told when the unit's software version changes, for example when one unit of a pair was updated and the other was not.
+
+Good to know:
+
+- A unit is tracked by its own ID, so it stays the same device when its name or IP address changes. A unit with two network connections is listed once.
+- A unit on another subnet is not found by the scan. Add it with **Add Manual Monitor**, device type **DMX Core unit**, and its address; add the web port when it is not 80 or 8000 (`192.168.1.50:8011`).
+- A unit running software from before this feature shows as Connected with the note "Update this unit to see its details".
+- The unit being watched needs nothing: no setting, no sign-in, and no particular license. Only the unit doing the watching needs the Device Monitor.
+- A Satellite Unit does not run the Device Monitor itself, but it can be watched.
