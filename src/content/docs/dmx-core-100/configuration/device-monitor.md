@@ -62,6 +62,26 @@ Good to know:
 - The unit being watched needs nothing: no setting, no sign-in, and no particular license. Only the unit doing the watching needs the Device Monitor.
 - A Satellite Unit does not run the Device Monitor itself, but it can be watched.
 
+### Limits
+
+For a monitored unit, the **Status** page has a **Limits** table below Unit Status. Tick a row to get an alarm when that value stays past its limit:
+
+| Value | Alarm when | Default |
+|---|---|---|
+| CPU temperature | above the limit | 80 °C for 1 minute |
+| Module temperature | above the limit | 70 °C for 1 minute |
+| CPU usage | above the limit | 90% for 5 minutes |
+| Memory used | above the limit | 90% for 5 minutes |
+| Free storage | below the limit | 1 GB for 1 minute |
+
+Both numbers can be changed when ticking the row and later with **edit**.
+
+- The time is how long the value has to stay past the limit. A short spike is not an alarm: while the time is running the row still says **OK** and the line below it says what is building up. One reading back inside the limit ends the alarm and starts the count over.
+- Free storage is in GB, not a percentage, so the same limit works for a small module and a large disk.
+- The CPU usage a unit reports is its average over the last minute.
+- Only the values a unit reports are listed. Desktop software reports no temperatures.
+- An alarm shows as **Out of range** on the row and on the device in the monitored list, and is reported to the portal like any other monitored value.
+
 ### Satellite Units of this unit
 
 On a Main Unit, its own [Satellite Units](/dmx-core-100/integrations/linked-units) get a little more:
