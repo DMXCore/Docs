@@ -61,3 +61,13 @@ Good to know:
 - A unit running software from before this feature shows as Connected with the note "Update this unit to see its details".
 - The unit being watched needs nothing: no setting, no sign-in, and no particular license. Only the unit doing the watching needs the Device Monitor.
 - A Satellite Unit does not run the Device Monitor itself, but it can be watched.
+
+### Satellite Units of this unit
+
+On a Main Unit, its own [Satellite Units](/dmx-core-100/integrations/linked-units) get a little more:
+
+- In the scan list a connected Satellite Unit is marked **Satellite Unit of this unit**. One on another subnet is listed too, from its connection to this unit, so it does not have to be added by address.
+- Its **Status** page has the row **Link to this unit**: Connected or Not connected. This is separate from the device status. A Satellite Unit that lost its link but is still running stays **Connected** with the link shown as Not connected.
+- It is checked the moment its link comes or goes, so a Satellite Unit that stops shows as **Disconnected** within seconds, not after three missed checks.
+
+Both units need software from 12/01/2026 or later for this.
