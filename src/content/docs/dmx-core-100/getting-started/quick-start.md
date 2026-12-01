@@ -36,7 +36,7 @@ An output tells the DMX Core 100 where to send DMX data - which protocol and uni
 See [Output Config](/dmx-core-100/configuration/output-config) for all options.
 
 :::tip[Using an Advatek controller?]
-If you're driving an Advatek PixLite pixel controller, you can skip the manual entry above. Go to **Utilities > Device Monitor**, let the DMX Core 100 discover the controller, and click **Create Output** directly on the port you want to drive - the protocol and start universe are filled in from the device. See the [Advatek Lighting](/dmx-core-100/integrations/advatek-lighting) guide.
+If you're driving an Advatek PixLite pixel controller, you can skip the manual entry above. Go to **Utilities > Device Monitor**, let the DMX Core 100 discover the controller, and click **Create Output** directly on the port you want to drive - the protocol and start universe are filled in from the device. See the [Advatek Lighting](/dmx-core-100/integrations/advatek-lighting) guide. (The Device Monitor is not part of the Basic license; there, enter the output by hand.)
 :::
 
 ## Path A - Control a Fixture and Save a Preset

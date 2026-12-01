@@ -54,7 +54,7 @@ Everything that writes to those slots - cues, presets, effects and [routed input
 Each output must send somewhere different. Two outputs with the same output type, universe and destination would send the same packets twice, so the second one is not used. When you also route input, don't send a slot back onto a universe the DMX Core 100 receives on the same protocol; see [Loops and conflicts](/dmx-core-100/lighting/stream-routing#loops-and-conflicts).
 
 :::tip[Driving an Advatek controller?]
-The [Device Monitor](/dmx-core-100/configuration/device-monitor) can create an output directly from a discovered Advatek controller's port, pre-filled with the right protocol and universes. See [Advatek Lighting](/dmx-core-100/integrations/advatek-lighting).
+The [Device Monitor](/dmx-core-100/configuration/device-monitor) can create an output directly from a discovered Advatek controller's port, pre-filled with the right protocol and universes. See [Advatek Lighting](/dmx-core-100/integrations/advatek-lighting). The Device Monitor is not part of the Basic license.
 :::
 
 ## Toggling All Output

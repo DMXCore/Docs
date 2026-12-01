@@ -37,7 +37,7 @@ The cloud tunnel provides access to the Web UI only. Direct DMX output (ArtNet/s
 
 ## Expose another device's web UI via tunnel
 
-On **Utilities > Device Monitor**, an Advatek (and similar) monitored device can have **Expose web UI via tunnel** turned on. When the portal tunnel to this Core is open, that device's own web UI becomes reachable through the tunnel - this is not the Core's Web UI, and it is not on **Device > System**.
+On **Utilities > Device Monitor**, an Advatek (and similar) monitored device can have **Expose web UI via tunnel** turned on. When the portal tunnel to this Core is open, that device's own web UI becomes reachable through the tunnel - this is not the Core's Web UI, and it is not on **Device > System**. It needs the Device Monitor, which is not part of the Basic license.
 
 :::tip[Part of the cloud portal]
 The cloud tunnel is one part of the [DMX Core portal](/dmx-core-100/remote-management), which also provides remote fleet monitoring, health alerts, remote operations, and software updates.

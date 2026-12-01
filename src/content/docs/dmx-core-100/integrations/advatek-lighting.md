@@ -13,6 +13,10 @@ This page covers the deeper Advatek-specific integration. For basic setup - conn
 Advatek device discovery and monitoring are available in the Web UI under **Utilities > Device Monitor**.
 :::
 
+:::note[Full license]
+The Device Monitor, and with it everything on this page, is part of the Full license (and of demo mode). It is not in the [Basic license](/dmx-core-100/desktop-software#basic-license). A Basic unit can still drive a PixLite: add the Art-Net or sACN output by hand on the [Outputs](/dmx-core-100/configuration/output-config) page.
+:::
+
 ![Device Status page for a discovered Advatek PixLite controller](/assets/device/advatek-device-status.png)
 
 ## Supported Devices

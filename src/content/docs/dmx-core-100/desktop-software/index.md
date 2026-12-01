@@ -30,6 +30,7 @@ Purchasing a license removes the demo interruptions. A license is tied to the ma
 | [Channel Rules](/dmx-core-100/playback/channel-rules) | No | Yes |
 | [Audio Routing](/dmx-core-100/playback/sounds#multichannel-audio) | No | Yes |
 | [Plugins](/dmx-core-100/integrations/plugins) | No | Yes |
+| [Device Monitor](/dmx-core-100/configuration/device-monitor) (with the [Advatek](/dmx-core-100/integrations/advatek-lighting) integration) | No | Yes |
 | Main Unit for [Linked Units](/dmx-core-100/integrations/linked-units) | No | Yes |
 
 ### Basic License
@@ -37,7 +38,8 @@ Purchasing a license removes the demo interruptions. A license is tied to the ma
 The Basic license is for a smaller, fixed setup. What it leaves out is hidden in the Web UI and on the touchscreen, and is refused over the API, OSC and schedules too.
 
 - **8 universes.** Any number of outputs can be set up, but only 8 universes are sent, counted by slot: one slot sent to several destinations or protocols counts once. The outputs created first come first. When more are set up, a **Universe limit** configuration notice says how many are not sent.
-- **Your content stays.** Timelines, panels, rules and plugin settings from a Full unit or a backup are kept, just not used. Moving to a Full license brings them back.
+- **Your content stays.** Timelines, panels, rules, plugin settings and monitored devices from a Full unit or a backup are kept, just not used. Moving to a Full license brings them back.
+- **No Device Monitor.** A Basic unit does not scan the network for devices, watch them or report on them to the portal, so the Advatek discovery, Create Output and health pages are not there either. Outputs are added by hand on the Outputs page.
 - A Basic unit can be a [Satellite Unit](/dmx-core-100/integrations/linked-units); that needs no license of its own.
 
 ### Full License

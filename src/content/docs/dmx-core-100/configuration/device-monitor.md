@@ -9,6 +9,10 @@ The Device Monitor discovers hardware on your network and keeps an eye on it - s
 The Device Monitor is available under **Utilities > Device Monitor**. (Earlier releases called this page *Device Status*.)
 :::
 
+:::note[Full license]
+The Device Monitor is part of the Full license (and of demo mode). It is not in the [Basic license](/dmx-core-100/desktop-software#basic-license): a Basic unit has no Device Monitor page, scans for nothing and monitors nothing. Devices that were being monitored are kept and are watched again after a move to Full.
+:::
+
 ![Device Monitor with discovered Advatek, DMXking, and Stream Deck devices](/assets/web/device-monitor.png)
 
 ## Discovering Devices
