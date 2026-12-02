@@ -15,7 +15,7 @@ The [DMX Core USB Interface Utility](/usb-interface/config-utility/) shows each 
 
 **RDM works live, too.** With the show running, the utility can find fixtures, change their DMX address, label or personality, identify them and read their sensors. See [RDM](/usb-interface/config-utility/#rdm).
 
-The utility runs on **Windows, macOS and Linux**.
+The utility runs on **Windows, macOS and Linux**, and on an **iPad**.
 
 ![The DMX Core USB Interface Utility showing port A's live DMX levels while another program has the serial port open](/assets/usb-interface/monitor-while-program-runs.png)
 
@@ -26,6 +26,10 @@ Some lighting software, such as Lightkey, uses only one port per interface. Turn
 ### sACN and Art-Net over USB
 
 For lighting software that can't use a USB serial interface but sends sACN or Art-Net, turn on the [USB network](/usb-interface/usb-network/). The interface then also shows up as a USB network adapter and sends sACN and Art-Net out on its DMX ports, each port on its own universe. No network setup is needed.
+
+### Works with an iPad
+
+Plug the interface into an iPad with a USB-C cable: the utility for iPad tests lines, shows DMX levels, sets up RDM fixtures and updates the firmware, and lighting apps send DMX over the USB network with sACN or Art-Net. See [Using the USB Interface with an iPad](/usb-interface/ipad/).
 
 ## Supported hardware
 

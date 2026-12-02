@@ -282,6 +282,7 @@ export default defineConfig({
             { label: 'Lighting Software', slug: 'usb-interface/lighting-software' },
             { label: 'USB Network (sACN, Art-Net)', slug: 'usb-interface/usb-network' },
             { label: 'DMX Core USB Interface Utility', slug: 'usb-interface/config-utility' },
+            { label: 'Using It with an iPad', slug: 'usb-interface/ipad' },
             { label: 'Settings', slug: 'usb-interface/settings' },
             { label: 'Troubleshooting', slug: 'usb-interface/troubleshooting' },
             { label: 'FAQ', slug: 'usb-interface/faq' },

@@ -3,7 +3,7 @@ title: DMX Core USB Interface Utility
 description: Install and use the DMX Core USB Interface Utility to check ports, view DMX levels, change settings, update firmware and use RDM
 ---
 
-The DMX Core USB Interface Utility shows what the interface is doing (ports, DMX levels, RDM), changes its settings, sends test patterns and installs firmware. It runs on **Windows, macOS and Linux**, and updates itself when a new version is published.
+The DMX Core USB Interface Utility shows what the interface is doing (ports, DMX levels, RDM), changes its settings, sends test patterns and installs firmware. It runs on **Windows, macOS and Linux**, and updates itself when a new version is published. There is also a version for **iPad**: see [Using the USB Interface with an iPad](/usb-interface/ipad/).
 
 ## Monitoring and RDM while your lighting software runs
 

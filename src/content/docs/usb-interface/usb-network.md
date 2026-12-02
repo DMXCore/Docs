@@ -3,7 +3,7 @@ title: USB Network (sACN and Art-Net)
 description: Drive the DMX Core USB Interface with sACN or Art-Net over its USB cable, for lighting software that can't use a USB serial interface
 ---
 
-Some lighting software has no driver for USB serial DMX interfaces but can send **sACN** or **Art-Net**. QLab is one example. For that software, the USB Interface can also show up on the computer as a **USB network adapter**. It takes sACN and Art-Net over the same USB cable and sends them out on its DMX ports. You don't need a network switch, an Ethernet node or any network setup.
+Some lighting software has no driver for USB serial DMX interfaces but can send **sACN** or **Art-Net**. QLab is one example. For that software, the USB Interface can also show up on the computer as a **USB network adapter**. It takes sACN and Art-Net over the same USB cable and sends them out on its DMX ports. You don't need a network switch, an Ethernet node or any network setup. It is also how lighting apps on an [iPad](/usb-interface/ipad/) send DMX to the interface.
 
 The USB network is a setting, off by default. It needs USB Interface firmware 1.0.24 or later and a current [DMX Core USB Interface Utility](/usb-interface/config-utility/). The list of received universes needs firmware 1.0.25 or later.
 
