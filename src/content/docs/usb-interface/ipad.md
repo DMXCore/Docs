@@ -14,7 +14,7 @@ You can use the utility on its own, as a DMX tester and RDM tool, without any li
 
 * A DMX Core Pico 2 with **USB Interface firmware 1.0.33 or later**.
 * An iPad with a USB-C port, and a USB-C cable that carries data (some charging cables don't).
-* The utility: install **DMX Core USB Interface Utility** from the App Store.
+* The utility: install [**DMX Core USB Interface Utility**](https://apps.apple.com/app/id6841251143) from the App Store.
 
 ## The utility
 
