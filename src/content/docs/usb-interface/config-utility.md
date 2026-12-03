@@ -44,9 +44,13 @@ The utility needs libusb, which most desktop distributions include. If it is mis
 
 The first time the utility sees the interface, Linux does not let it open the device yet. Click **Allow USB access** and enter your password; the utility adds the udev rule Linux needs.
 
+### iPad
+
+Install [DMX Core USB Interface Utility](https://apps.apple.com/app/id6841251143) from the App Store. See [Using the USB Interface with an iPad](/usb-interface/ipad/) for what you need and what is different there.
+
 ### Updates
 
-The utility checks for a new version every time it starts. When one is ready, a **Restart to update** button appears at the bottom of the window. **About > Check for updates** checks right away.
+The utility checks for a new version every time it starts. When one is ready, a **Restart to update** button appears at the bottom of the window. **About > Check for updates** checks right away. On an iPad, updates come from the App Store.
 
 ## The main window
 
