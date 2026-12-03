@@ -16,10 +16,6 @@ You can use the utility on its own, as a DMX tester and RDM tool, without any li
 * An iPad with a USB-C port, and a USB-C cable that carries data (some charging cables don't).
 * The utility: install **DMX Core USB Interface Utility** from the App Store.
 
-:::caution[Update older firmware on a computer first]
-Firmware before 1.0.33 can't be reached from an iPad, so the utility there doesn't find the interface and can't update it. Update it once with the [utility on a computer](/usb-interface/config-utility/); after that, updates work from the iPad.
-:::
-
 ## The utility
 
 Plug the interface into the iPad and open the utility. The interface shows up by itself, with the same window as on a computer: the port cards on the left, and the **DMX levels**, **RDM** and **USB network** panes beside them. See [DMX Core USB Interface Utility](/usb-interface/config-utility/) for what each part does.
