@@ -65,6 +65,22 @@ When a network sender stops, the port goes back to what the serial side has it d
 
 A port set to **Input** in [Settings](/usb-interface/settings/#port-direction) ignores the network.
 
+## RDM over Art-Net
+
+With firmware 1.0.34 or later, Art-Net software can find the RDM fixtures on both ports and set them up over the USB network: fixture details, DMX start address, personality and identify. Each port's fixtures appear under the port's Art-Net Port-Address.
+
+The interface discovers the fixtures itself, once when the port starts and then every 30 seconds in the background, and hands the list to the software when it asks. DMX keeps going meanwhile. It keeps up to 64 fixtures per port.
+
+What it needs:
+
+* **RDM** turned on in [Settings](/usb-interface/settings/) (it is by default), and the port not set to **Input**.
+* A license that includes the USB network (see [License](#license)).
+* RDM turned on for the universe in your lighting software, if it has such a setting.
+
+RDM from the serial port and from the [utility](/usb-interface/config-utility/#rdm) keeps working beside it. A port's line takes one request at a time, and the interface's own background discovery waits while a program or the utility is using RDM on that port.
+
+sACN has no RDM, so this is for Art-Net only.
+
 ## Seeing what arrives
 
 While the network is on, the **USB network** pane shows:
@@ -84,6 +100,7 @@ The USB network is included with DMX Core hardware. It is part of the board's [a
 | Software | Platform | Result |
 | --- | --- | --- |
 | Lightkey | macOS | Works with both ports on sACN, or both on Art-Net. Mixing them (sACN to one port and Art-Net to the other) did not work in Lightkey. |
+| Luminair | iPadOS | Works with Art-Net and with sACN. For RDM over Art-Net, see [Using the USB Interface with an iPad](/usb-interface/ipad/#rdm-from-a-lighting-app). |
 | sACN and Art-Net test senders | Windows 11 | Works: sACN multicast and unicast, Art-Net unicast and broadcast, and Art-Net discovery. |
 
 Other platforms and software have not been tested yet. If you try it, we'd like to hear how it went: [open an issue on GitHub](https://github.com/DMXCore/USBInterface-Public/issues).
@@ -91,7 +108,6 @@ Other platforms and software have not been tested yet. If you try it, we'd like 
 ## Not in this version
 
 * DMX input sent out to the network. Input still goes to the computer over the serial port.
-* RDM over Art-Net. RDM works over the serial port and in the [utility](/usb-interface/config-utility/#rdm).
 * Merging or sACN priority between senders.
 * sACN universe discovery and sync, and Art-Net sync and remote configuration.
 * A web page on the interface.

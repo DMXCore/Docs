@@ -41,7 +41,7 @@ Yes, on every port. Port A works with RDM-capable lighting software such as OLA,
 
 ### Does it support Art-Net or sACN?
 
-Yes, from the computer to the DMX ports, over the USB cable. Turn on the [USB network](/usb-interface/usb-network/): the interface also shows up as a USB network adapter and sends sACN and Art-Net out on its DMX ports, each port on its own universe. It is for lighting software that can't use a USB serial interface. It doesn't send DMX input to the network or do RDM over Art-Net.
+Yes, from the computer to the DMX ports, over the USB cable. Turn on the [USB network](/usb-interface/usb-network/): the interface also shows up as a USB network adapter and sends sACN and Art-Net out on its DMX ports, each port on its own universe. It is for lighting software that can't use a USB serial interface. From firmware 1.0.34 it also does [RDM over Art-Net](/usb-interface/usb-network/#rdm-over-art-net). It doesn't send DMX input to the network.
 
 ### How do I power it?
 

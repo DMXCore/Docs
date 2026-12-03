@@ -88,7 +88,7 @@ Details and setup steps for each are on the [Lighting Software](/usb-interface/l
 ## Limitations
 
 * Software that talks to interfaces through FTDI's D2XX driver, instead of a serial (COM) port, does not see the interface.
-* sACN and Art-Net over USB are for output only: no merging, no DMX input to the network and no RDM over Art-Net. See [USB Network](/usb-interface/usb-network/#not-in-this-version).
+* sACN and Art-Net over USB are for output (and RDM over Art-Net) only: no merging and no DMX input to the network. See [USB Network](/usb-interface/usb-network/#not-in-this-version).
 * On the DMX Core Pico 2, DMX input on port B needs software that supports two-port input, such as DMX Core 100, or [a serial port per DMX port](/usb-interface/ports-and-wiring/#a-serial-port-per-dmx-port). The digital inputs and outputs are not used by this firmware.
 
 ## Purchase Information

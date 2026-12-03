@@ -48,6 +48,14 @@ The universes, who drives a port when several things send, and the **Received** 
 
 Tested with Luminair on iPadOS, with Art-Net and with sACN.
 
+### RDM from a lighting app
+
+With firmware 1.0.34 or later, an Art-Net app can also find the RDM fixtures on the interface's ports and set them up: see [RDM over Art-Net](/usb-interface/usb-network/#rdm-over-art-net). In Luminair, enter the interface's **Device** address as the Art-Net node (unicast on, broadcast off), turn on RDM for the universe, and tap **RDM** under the node.
+
+An app looks for RDM fixtures with a broadcast, and an iPad on Wi-Fi sends broadcasts there instead of to the interface. If the app finds no fixtures, turn Wi-Fi off on the iPad while you use RDM, so its network traffic goes to the interface.
+
+The utility's own **RDM** pane works either way and needs no USB network.
+
 ## Updating the firmware from the iPad
 
 Tap **Firmware…**, pick the version and tap **Install**. The interface restarts as a USB drive named **RPI-RP2**, and iPadOS shows its file dialog: choose that drive and tap **Open**. The utility copies the firmware onto it, and the interface restarts with the new firmware and shows up again.
