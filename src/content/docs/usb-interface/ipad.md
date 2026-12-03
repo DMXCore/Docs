@@ -67,3 +67,7 @@ The port also appears on a computer, in programs that list MIDI ports. If it is 
 ## iPhone
 
 The utility is for iPad. It is not available for iPhone.
+
+## Getting help
+
+See [Troubleshooting](/usb-interface/troubleshooting/) and the [FAQ](/usb-interface/faq/) first. If that doesn't solve it, [contact us](https://dmxprosales.com/pages/contact-us), and attach the log from the Files app (**On My iPad > DMX Core USB > Logs**) if you can.
