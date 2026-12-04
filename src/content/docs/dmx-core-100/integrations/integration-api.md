@@ -36,6 +36,32 @@ every device running protocol version 1 speaks.
 5. Send `Authorization: Bearer <integration-api-key>` on every request, including the
    WebSocket upgrade.
 
+### Key in the URL
+
+Some control systems can only send a URL and a body, with no way to add a header
+(Allonis myServer's `PostURL`, for one). For those, put the key in the query string
+as `access_token`:
+
+```
+POST http://<device-host>/api/integration/v1/execute?access_token=<integration-api-key>
+Content-Type: application/json
+
+{ "code": "preset.PARTY", "command": "toggle" }
+```
+
+- It works on every path under `/api/integration/v1`, the `events` WebSocket included,
+  and nowhere else: [`/mcp`](/dmx-core-100/integrations/mcp-server) still needs the
+  header.
+- When a request has both, the `Authorization` header is used.
+- URL-encode the key if your client does not do it for you.
+
+:::caution
+Use the header whenever the client can send one. A URL ends up in the client's own
+logs, in browser history and in any proxy along the way. The DMX Core 100 removes the
+key from its own logs, but it cannot do that for other systems. Keep such clients on a
+trusted LAN (or use HTTPS), and give each one its own key so you can revoke it on its own.
+:::
+
 ### Ports
 
 Use the **same HTTP/HTTPS ports as the Web UI**. Do not use the OSC UDP port.
