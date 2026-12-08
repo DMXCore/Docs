@@ -53,7 +53,9 @@ Content-Type: application/json
   and nowhere else: [`/mcp`](/dmx-core-100/integrations/mcp-server) still needs the
   header.
 - When a request has both, the `Authorization` header is used.
-- URL-encode the key if your client does not do it for you.
+- Keys only use the characters `A-Z a-z 0-9 - _`, so they can go in the URL as they
+  are. A key issued by older software can contain `+`, `/` or `=`: percent-encode it,
+  or issue a new key (some control systems drop a `+` even when it is encoded).
 
 :::caution
 Use the header whenever the client can send one. A URL ends up in the client's own
