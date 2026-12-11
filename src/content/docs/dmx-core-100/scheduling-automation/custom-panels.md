@@ -69,6 +69,8 @@ Saving a panel updates every Satellite Unit showing it. To put a panel on a Sate
 
 **Export** on the Panels page saves a panel with its images as one `.dmxpanel` file, to keep or to bring to another unit with **Import**. **Replace** loads a file over an existing panel and keeps its code, so menu items and links to it keep working. Panels and their images are part of a full backup.
 
+For a complete example to load and take apart, see the [Steeple demo on GitHub](https://github.com/DMXCore/DmxCore100-Demos/tree/main/Steeple): a two-page panel with color presets, a level fader and a custom color page.
+
 ## Hiding Panels
 
 A unit that never uses panels can leave them out of the menus: turn on **Hide Panels** under **Settings > System**, in the Web UI or on the touchscreen. This removes Panels from the Web UI sidebar, from **Utilities** on the touchscreen, from the item types of a Custom Menu and from the demo data. Panels that already exist keep working: a Custom Menu item, a Satellite Unit or a bookmarked link still opens them.

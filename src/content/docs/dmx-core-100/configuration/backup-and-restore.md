@@ -73,6 +73,8 @@ On the **Backup & Restore** page, under **Share Configuration**:
 
 A full backup can be imported the same way, to take only its programming. A file made with a newer software version than the unit runs is refused: update the unit first.
 
+Ready-made demo setups to load this way, for inspiration or as a starting point, are in the [demos on GitHub](https://github.com/DMXCore/DmxCore100-Demos).
+
 Use a backup, not a configuration file, to protect a unit: only a full backup restores the unit's settings and users.
 
 ## S-Play Import
