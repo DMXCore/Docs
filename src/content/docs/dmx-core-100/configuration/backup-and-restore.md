@@ -59,6 +59,22 @@ On a wall-mounted appliance the service restarts. On Windows, macOS, or Linux de
 2. On the touchscreen, go to **Utilities > File Explorer**
 3. Open the backup ZIP and choose **Restore as full backup (replace everything on this device)**
 
+## Sharing a Configuration
+
+A configuration file is for handing a setup to someone else, or copying it to another unit. It holds what is programmed on the unit and nothing about the unit itself:
+
+- **In the file:** fixtures, zones, presets, cues, sounds, timelines, schedules, triggers, outputs, panels, custom menus and images.
+- **Not in the file:** system settings, network settings, the license, users and PINs, API keys, Satellite Unit links, plugins, the audit log and logs.
+
+On the **Backup & Restore** page, under **Share Configuration**:
+
+- **Export Configuration** downloads the file (`.dmxconfig`).
+- **Import Configuration** loads one. It replaces everything programmed on the unit with what is in the file and restarts the unit (on a computer, the app closes and you start it again). The unit's own settings, license, users and PINs stay as they are.
+
+A full backup can be imported the same way, to take only its programming. A file made with a newer software version than the unit runs is refused: update the unit first.
+
+Use a backup, not a configuration file, to protect a unit: only a full backup restores the unit's settings and users.
+
 ## S-Play Import
 
 The DMX Core 100 can import backup files from Enttec S-Play devices, making migration straightforward.
