@@ -120,7 +120,7 @@ How it behaves with the rest of the show:
   **Set off** to release it.
 - **Blackout masks it** like everything else, and it comes back when Blackout
   is released, unless the event is set to **Ignore Blackout**.
-- **Output Off parks it.** Nothing goes out while output is off, and a held
+- **Output Off mutes it.** Nothing goes out while output is off, and a held
   channel comes back when output is turned on. A Set on fired while output is
   off is ignored, like any other output event.
 - **Two events on the same channel:** the higher level wins, and the channel

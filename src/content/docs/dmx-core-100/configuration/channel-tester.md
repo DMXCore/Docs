@@ -66,4 +66,4 @@ On a phone, or with the **Grid** button, the faders become the Output Monitor's 
 - One tester session per device. Starting a session elsewhere takes over and releases the first session's slot
 - A session resumes when you navigate away and back within the Web UI; closing the tab or the browser ends it
 - Levels are not saved: a restart of the device releases the slot
-- [Output Off](/dmx-core-100/basics/blackout-and-stop) parks the levels and brings them back when output is turned on; Blackout sends zeros until it is released; a recorder session parks them until it ends
+- [Output Off](/dmx-core-100/basics/blackout-and-stop) keeps the levels from being sent until output is turned on; Blackout sends zeros until it is released; a recorder session parks them until it ends

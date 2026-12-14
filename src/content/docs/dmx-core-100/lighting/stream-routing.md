@@ -72,7 +72,7 @@ Routed input is an external source, not something the DMX Core 100 is playing, s
 |---|---|
 | **Stop** | Keeps streaming. Stop ends the DMX Core 100's own playback; the console's universes carry on. |
 | **Blackout** | Masked to zero like everything else, and comes back when Blackout is switched off. A live console cannot fill the output while Blackout is on. |
-| **Output Off** | Parked: nothing is sent, but the device keeps listening so the Inputs page still shows the sources. **Output On** resumes routing at once. |
+| **Output Off** | Keeps running, but nothing is sent. The Inputs page still shows the sources, and **Output On** sends the routed input again at once. |
 
 While a recording is being made, routing keeps running, which is exactly what you want when recording a show that the DMX Core 100 is itself routing. It is parked only while the recorder plays back a take for review, so that the live feed does not merge into what you are checking.
 
