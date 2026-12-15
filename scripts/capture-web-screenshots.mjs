@@ -375,9 +375,23 @@ const SHOTS = [
   { name: 'music-show-editor', path: '/musicshows/5', waitFor: '.zone-card' },
   { name: 'protocol', path: '/settings/PROTOCOL' },
   {
+    // A new, unsaved Fire effect: the pixel preview, Apply Mode and the intensity curve
     name: 'effect-editor',
-    path: '/effects/19',
-    waitFor: 'select, .form-select',
+    path: '/effects/0',
+    waitFor: '.pixel-canvas',
+    before: async (page) => {
+      await page.evaluate(() => {
+        const row = (label) =>
+          [...document.querySelectorAll('.row')].find((r) => r.innerText.trim().startsWith(label));
+        const set = (el, value, event) => {
+          el.value = value;
+          el.dispatchEvent(new Event(event, { bubbles: true }));
+        };
+        set(row('Name').querySelector('input'), 'Fireplace', 'input');
+        set(row('Generator').querySelector('select'), 'FIRE', 'change');
+      });
+      await sleep(1500);
+    },
   },
   {
     name: 'cloud-tunnel',

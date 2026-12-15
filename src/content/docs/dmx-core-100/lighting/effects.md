@@ -32,9 +32,32 @@ Effects are managed under **Lighting > Effects** in the Web UI, and applied from
 | Wash | All fixtures in one color that moves to the next color of its list when the music changes section, or on a timer |
 | Welding | Harsh, irregular bursts like arc welding |
 
-Each generator has its own parameters - speed, length, attack/decay, smoothing, secondary intensity, colors - and a **Preview** so you can tune it in the editor. **Test** runs the effect live, and **Apply Globally** puts it on all fixtures immediately.
+Each generator has its own parameters - speed, length, attack/decay, smoothing, secondary intensity, colors - and a moving **Preview** so you can tune it in the editor. Under **Test**, **Apply Globally** runs the effect on all fixtures and **Apply to Zone** on one zone.
 
-![Effect editor - generator, parameters, and preview](/assets/web/effect-editor.png)
+![Effect editor - generator, pixel preview, and parameters](/assets/web/effect-editor.png)
+
+## Preview
+
+The **Preview** under the generator plays the effect on a row of pixels, in fixture order, without sending anything to your fixtures. It follows a slider while you drag it and stays in view as you scroll down the parameters.
+
+- **Pixels** sets how many pixels are shown, from 1 to 170 (one universe of RGB pixels). Set it to the number of fixtures or pixels the effect will run on to see the pattern as it will look there. The number is remembered in the browser and is not part of the effect.
+- The button next to **Preview** pauses and resumes the movement.
+- Effects that set only brightness are shown in white, since they keep the fixture's own color.
+- Effects driven by the [metronome](/dmx-core-100/lighting/tempo) or an external trigger play to a simulated 120 BPM beat or one trigger per second. Effects that listen to music play to a [simulated song](#previewing-music-effects). A note under the pixels says which.
+- Random effects such as Fire show a typical run, not the exact flicker your fixtures will have.
+
+**Intensity (First Pixel)** below the parameters is the brightness of the first pixel over one loop of the preview.
+
+If the effect is already running on your fixtures, they get a new value when you release the slider.
+
+## Apply Mode
+
+Chaser, Crackling, Fire, Flickering, Lightning, Sinus, TV Simulation and Welding have an **Apply Mode**:
+
+- **Per Fixture** - each fixture is different. Chaser and Sinus move along the fixtures by the **Spread**; the random effects give each fixture its own flicker, so a row of candles does not flicker in step
+- **Synchronized** - all fixtures do the same at the same time
+
+Each [copy of a fixture](/dmx-core-100/lighting/fixture-setup#splitting-and-combining-fixtures) counts as a fixture of its own, so pixel tape set up as copies varies pixel by pixel. New effects start on **Per Fixture**, except Lightning, TV Simulation and Welding, which start on **Synchronized** because they usually stand for a single light source. In the random effects the pattern repeats after 512 fixtures and copies.
 
 **Colors from a palette.** Chaser, Onset Flash and Wash have a **Palette** select above their color list. Pick a [color palette](/dmx-core-100/lighting/color-palettes) and the effect uses its colors (the preview shows them, and the palette's **Edit palette** link opens it); editing the palette later recolors the running effect. The effect's own color list is hidden while a palette is chosen, and is used again if the palette is cleared or deleted.
 
@@ -103,7 +126,7 @@ A Wash on **Timer** does not need audio at all.
 
 ### Previewing music effects
 
-The **Preview** in the editor plays a simulated song for every effect that listens to the music: a quiet intro without a kick, a build with a kick, a breakdown, and a loud peak, with a section change, breakdown and drop between them. The dashed line is the song's activity. For Spectrum, Twinkle, Onset Flash and Wash the preview also shows eight fixtures in their order as strips, so you can see the pattern across fixtures without audio or a rig.
+The [**Preview**](#preview) in the editor plays a simulated song for every effect that listens to the music: a quiet intro without a kick, a build with a kick, a breakdown, and a loud peak, with a section change, breakdown and drop between them. The dashed line on the intensity curve is the song's activity. The pixels play to the same song, so you can see the pattern of Spectrum, Twinkle, Onset Flash and Wash across fixtures without audio or a rig.
 
 ### Tips
 
