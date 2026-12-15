@@ -230,8 +230,10 @@ All JSON, camelCase. Field names are exactly those in the examples. Errors are
 
 Identity plus a device snapshot. Additive fields may appear without a
 `protocolVersion` bump; ignore ones you do not use. Poll this for show name,
-temperatures, and health. **Do not call `/api/status`** - that is admin REST,
-not this API, and Integration keys are refused there.
+temperatures, and health. **Do not call `/api/status`** with an Integration key -
+that is a separate request, and Integration keys are refused there. A monitoring
+system that only reads can use the [Status API](/dmx-core-100/integrations/status-api)
+without a key.
 
 ```json
 {
