@@ -84,6 +84,17 @@ A dynamic cue's detail page shows its **intensity** over time under the buttons:
 - The intensity holds every slot at its last value. Many consoles do not resend a slot that has not changed, so a slot that was set once and left alone still counts for the whole time it is lit.
 - Drag the yellow **in-point** and **out-point** markers to trim the cue; the fields follow, and **Save** stores them.
 
+### Trim to Content
+
+**Trim** under the intensity sets the in-point and out-point so the cue skips the black at its start and end. It only fills in the fields: **Save** stores them, and the recording itself is not changed.
+
+- **Black** (the button, and the default) skips the frames where every slot is at zero.
+- **Black and still** (from the arrow next to the button) also skips the parts at the ends where the look does not move, keeping the still frame right next to the movement. Use it for a recording that was started early or stopped late on a held look.
+- The note under the button says where the cue now plays, or that it is all black or has nothing to trim. If the loop points would lie outside the new part, it says so: move or clear them before you save.
+- To undo it, clear the in-point and out-point and save.
+
+On the touchscreen, **Trim black start/end** in the cue settings does the same as **Black** and saves the points at once. It does not change the recording, and when the loop points would lie outside the trimmed part it changes nothing.
+
 ## Loop Points
 
 :::tip[Web UI only]
@@ -97,7 +108,7 @@ With loop points, a cue that plays more than once plays the part before the loop
 - **Bounce Playback** ignores loop points, so the page hides them while bounce is on.
 - Playback started anywhere uses them: the Web UI, the touchscreen, triggers, schedules, playback faders and [timelines](/dmx-core-100/playback/timelines#the-editor).
 - An attached sound with **Restart Sound at Loop** goes back to the loop start with the cue, not to the beginning.
-- Trimming black or quantizing the timing on the touchscreen rewrites the recording, so it clears the loop points.
+- Quantizing the timing on the touchscreen rewrites the recording, so it clears the loop points.
 
 ### Setting the Loop
 
