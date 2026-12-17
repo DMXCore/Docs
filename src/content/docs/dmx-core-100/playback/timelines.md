@@ -30,10 +30,12 @@ Each timeline has a **code** and **name**, plus:
 
 Open a timeline and click **Editor**. Drag events from the **Available Events** panel - cues, presets, sounds, effects, control values, and scripts - onto the tracks, then drag to position and resize them.
 
-- **Cue tracks** - cue events show an **intensity profile** you can shape, ramping the cue's dimmer over its duration (fade a show in over ten seconds, dip it in the middle, out at the end)
+- **Cue tracks** - cue events show the cue's **intensity**, from all slots or one: click the slot badge on the event to step through the slots (Shift+click steps back; a cue with more than 8 slots opens a list), or pick one under **Waveform** in the event properties. The choice is kept in this browser. Cue events also have an **intensity profile** you can shape, ramping the cue's dimmer over its duration (fade a show in over ten seconds, dip it in the middle, out at the end)
 - **Sound tracks** - audio events render their **waveform** on the track, making it easy to line lighting hits up with the music. Each sound event has a **Loop** count (0 = forever), a **Layer** for same-layer replacement, like [cue playback layers](/dmx-core-100/playback/layers-and-priority#playback-layers), and an **Audio Routing** that picks which file channels play on which outputs of a multichannel sound card (empty uses the sound's own; see [Audio Routing](/dmx-core-100/playback/sounds#audio-routing))
 - **Control Value tracks** - move levels (like a DSP volume) at exact points in the show
 - **Other events** - script events run a [script](/dmx-core-100/scheduling-automation/scripting) at an exact timestamp, and **[Hold milestones](/dmx-core-100/playback/hold-milestones)** make the timeline wait for a trigger before continuing
+
+A cue or sound with [loop points](/dmx-core-100/playback/cues#loop-points) loops the same way in a timeline when the event repeats (a **Loop** count other than 1): the event draws the intro once, then each pass of the loop between white brackets, then the outro. Hovering over the event shows the loop times, and says when the event does not use them: when it plays once, or when its own in-point or out-point cuts into the loop. The event's length still ends playback, so an event that loops forever never reaches its outro.
 
 A playhead with **seek/scrub** lets you preview any point; **zoom** and snapping make fine alignment easy.
 

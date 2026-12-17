@@ -33,9 +33,18 @@ Each sound's detail page has:
 - **Code** - Unique identifier for API and external control
 - **Volume** - Playback volume level
 - **In-point** and **Out-point** - Play only part of the file
+- **Loop start** and **Loop end** - Repeat only part of the file (see [Waveform and Loop Points](#waveform-and-loop-points))
 - **Audio Routing** - Which channels of the file play on which outputs of the audio device (see [Multichannel Audio](#multichannel-audio))
 
 **Loop**, **Fade In (seconds)**, and **Fade Out (seconds)** are not per-sound fields. They live on the Sounds list as **Default Settings** (**Lighting > Sounds**), the same pattern as [cues](/dmx-core-100/playback/cues#default-settings).
+
+## Waveform and Loop Points
+
+:::tip[Web UI only]
+A sound's detail page shows its waveform, from the mix or one file channel you pick in the list, with the playhead and the parts outside the in-point and out-point dimmed. Zoom with the magnifier buttons or **Ctrl+wheel**, and drag the in-point and out-point markers to trim it.
+:::
+
+Loop points work as on [cues](/dmx-core-100/playback/cues#loop-points): a sound that plays more than once plays the part before the loop start once, repeats the part between the loop start and the loop end, then plays the rest. **Add Loop**, the blue brackets, **Test Seam**, **Finish** and **Clear Loop** work the same way. They take effect with a loop count of 2 or more, or 0, everywhere the sound plays, also as a cue's attached sound when its **Sound Loop** is not 1. The loop search (**Find Loops**) is for cues only.
 
 ## Multichannel Audio
 

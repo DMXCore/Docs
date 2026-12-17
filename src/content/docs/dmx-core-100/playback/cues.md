@@ -48,6 +48,7 @@ Long-hold a cue on the touchscreen, or open it in the Web UI, to edit its settin
 - **Name / Description** - Display name and notes
 - **Bounce Playback** - Play forward then backward for seamless looping
 - **In-point / Out-point** - Trim playback to a portion of the recording
+- **Loop start / Loop end** - Repeat only part of the recording, with an intro before it and an outro after it (see [Loop Points](#loop-points))
 - **Dimmer** - Overall brightness level for the cue output
 - **Only Admin** - Hide the cue from non-admin users
 - **Favorite** - Show the cue in [Favorites](/dmx-core-100/scheduling-automation/favorites)
@@ -72,6 +73,56 @@ The **Cue Fade Masks** editor (under **Lighting Setup**) selects which DMX chann
 ### Channel Rules
 
 [Channel Rules](/dmx-core-100/playback/channel-rules) adjust the output without modifying the cue files: cap or scale channels that were recorded too bright, copy channels to fixtures added after the show was recorded (multipatch), or repeat a few channels over a pixel tape. Rules apply to every source on the output, not only cues.
+
+## Intensity
+
+:::tip[Web UI only]
+A dynamic cue's detail page shows its **intensity** over time under the buttons: how bright the look is at each moment, from all slots or from one slot you pick in the list. The playhead follows playback, and the parts outside the in-point and out-point are dimmed.
+:::
+
+- **Zoom** with the magnifier buttons or **Ctrl+wheel** over the intensity; **Shift+wheel** or the scroll bar moves along a zoomed view, and **Fit** shows the whole cue again.
+- The intensity holds every slot at its last value. Many consoles do not resend a slot that has not changed, so a slot that was set once and left alone still counts for the whole time it is lit.
+- Drag the yellow **in-point** and **out-point** markers to trim the cue; the fields follow, and **Save** stores them.
+
+## Loop Points
+
+:::tip[Web UI only]
+Loop points are set on a dynamic cue's detail page. The touchscreen shows them in the cue settings (**Not set** when there are none) but does not change them.
+:::
+
+With loop points, a cue that plays more than once plays the part before the loop start once (the **intro**), then repeats only the part between the **loop start** and the **loop end**, then plays the rest (the **outro**). A show with a slow build-up can loop just its main part, or a recording with still frames at both ends can loop without the jump at the join.
+
+- They take effect when the cue plays with a **Loop** count of 2 or more, or 0 (forever). With a loop count of 1 the cue plays straight through, as before.
+- They are file positions, like the in-point and out-point, and must lie between the two. The loop must be at least half a second long. Set both or neither.
+- **Bounce Playback** ignores loop points, so the page hides them while bounce is on.
+- Playback started anywhere uses them: the Web UI, the touchscreen, triggers, schedules, playback faders and [timelines](/dmx-core-100/playback/timelines#the-editor).
+- An attached sound with **Restart Sound at Loop** goes back to the loop start with the cue, not to the beginning.
+- Trimming black or quantizing the timing on the touchscreen rewrites the recording, so it clears the loop points.
+
+### Setting the Loop
+
+1. Click **Add Loop** under the intensity. A first loop appears on the middle third of what plays, shaded between two blue brackets.
+2. Drag the brackets, or type the times in **Loop start** and **Loop end**. The intensity helps: put both points where the look is the same.
+3. Click **Test Seam** to hear and see the join: the cue plays from two seconds before the loop end and jumps back, with the points on the page even before you save them. It repeats until you stop it.
+4. **Save** stores the points. **Clear Loop** removes them.
+
+**Finish** (shown while the cue plays) stops the repeating: the pass under way plays to the loop end, then the outro plays and the cue ends. A Stop or Fade Out acts at once, as always.
+
+### Finding Loops
+
+**Find Loops** searches the cue, between the in-point and the out-point, for places where it can loop without a visible jump: where the look at the loop end, and the frames around it, match the loop start. The search runs on the unit in the background, takes a few seconds for a typical show and longer for a long one, and waits while a recording is running. **Cancel** stops it.
+
+The suggestions come longest first, each with a rating:
+
+| Rating | Meaning |
+|--------|---------|
+| **Seamless** | No visible difference at the jump |
+| **Good** | A few channels change a little, for example *12 of 18,840 channels change at the jump, most in slot 14* |
+| **Visible jump** | Listed only when nothing better was found |
+
+Hover over a suggestion to see it outlined on the intensity, and click **Use** to fill in the loop points. When the look never comes around again, the page says so instead of offering poor matches.
+
+With loop points set, **Find End for Start** keeps the loop start and searches only for matching loop ends, and **Find Start for End** does the opposite: useful when you know where the loop should begin.
 
 ## Playback Controls
 
