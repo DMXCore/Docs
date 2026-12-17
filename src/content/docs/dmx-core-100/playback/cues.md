@@ -83,6 +83,8 @@ A dynamic cue's detail page shows its **intensity** over time under the buttons:
 - **Zoom** with the magnifier buttons or **Ctrl+wheel** over the intensity; **Shift+wheel** or the scroll bar moves along a zoomed view, and **Fit** shows the whole cue again.
 - The intensity holds every slot at its last value. Many consoles do not resend a slot that has not changed, so a slot that was set once and left alone still counts for the whole time it is lit.
 - Drag the yellow **in-point** and **out-point** markers to trim the cue; the fields follow, and **Save** stores them.
+- **Test In** plays the cue once from the in-point, and **Test Out** plays the two seconds before the out-point. Both use the points on the page, saved or not, and store nothing; an empty point means the start or the end of the recording. When less than two seconds lie between the points, **Test Out** plays from the in-point. A cue's attached sound plays along with the same points.
+- Each test starts over, also when the cue is paused or already playing. Messages about tests, Trim and saving appear at the bottom of the page.
 
 ### Trim to Content
 
@@ -90,7 +92,7 @@ A dynamic cue's detail page shows its **intensity** over time under the buttons:
 
 - **Black** (the button, and the default) skips the frames where every slot is at zero.
 - **Black and still** (from the arrow next to the button) also skips the parts at the ends where the look does not move, keeping the still frame right next to the movement. Use it for a recording that was started early or stopped late on a held look.
-- The note under the button says where the cue now plays, or that it is all black or has nothing to trim. If the loop points would lie outside the new part, it says so: move or clear them before you save.
+- The note at the bottom of the page says where the cue now plays, or that it is all black or has nothing to trim. If the loop points would lie outside the new part, it says so: move or clear them before you save.
 - To undo it, clear the in-point and out-point and save.
 
 On the touchscreen, **Trim black start/end** in the cue settings does the same as **Black** and saves the points at once. It does not change the recording, and when the loop points would lie outside the trimmed part it changes nothing.
