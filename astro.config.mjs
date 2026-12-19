@@ -285,6 +285,7 @@ export default defineConfig({
             { label: 'DMX Core USB Interface Utility', slug: 'usb-interface/config-utility' },
             { label: 'Using It with an iPad', slug: 'usb-interface/ipad' },
             { label: 'Settings', slug: 'usb-interface/settings' },
+            { label: 'Protocol Specification', slug: 'usb-interface/protocol' },
             { label: 'Troubleshooting', slug: 'usb-interface/troubleshooting' },
             { label: 'FAQ', slug: 'usb-interface/faq' },
             { label: 'Firmware downloads', link: 'https://github.com/DMXCore/USBInterface-Public/releases', attrs: { target: '_blank', rel: 'noopener' } },
